@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mr. Dosa - Authentic South Indian Cuisine</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <!-- Header Section -->
+    <header class="bg-orange-500 text-white py-4">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <h1 class="text-3xl font-bold">Mr. Dosa</h1>
+            <nav>
+                <ul class="flex space-x-6">
+                    <li><a href="#varieties" class="hover:text-gray-200">Dosa Varieties</a></li>
+                    <li><a href="#about" class="hover:text-gray-200">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Dosa Varieties Section -->
+    <section id="varieties" class="py-12">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Our Dosa Varieties</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Variety 1 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold">Plain Dosa</h3>
+                    <p class="text-gray-600 mt-2">Classic crispy dosa made from fermented rice and lentil batter, served with chutney and sambar.</p>
+                    <p class="text-orange-500 font-bold mt-2">₹99</p>
+                    <div class="mt-4 flex items-center space-x-4">
+                        <input type="number" id="quantity-plain" min="1" value="1" class="w-20 p-2 border rounded-lg text-center">
+                        <button onclick="orderDosa('Plain Dosa', 'quantity-plain')" class="bg-orange-500 text-white px-4 py-2 rounded-full hover:bg-orange-600">Order Now</button>
+                    </div>
+                </div>
+                <!-- Variety 2 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold">Masala Dosa</h3>
+                    <p class="text-gray-600 mt-2">Crispy dosa filled with a spiced potato filling, served with coconut chutney and sambar.</p>
+                    <p class="text-orange-500 font-bold mt-2">₹149</p>
+                    <div class="mt-4 flex items-center space-x-4">
+                        <input type="number" id="quantity-masala" min="1" value="1" class="w-20 p-2 border rounded-lg text-center">
+                        <button onclick="orderDosa('Masala Dosa', 'quantity-masala')" class="bg-orange-500 text-white px-4 py-2 rounded-full hover:bg-orange-600">Order Now</button>
+                    </div>
+                </div>
+                <!-- Variety 3 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold">Onion Dosa</h3>
+                    <p class="text-gray-600 mt-2">Golden dosa topped with finely chopped onions, served with sambar and chutney.</p>
+                    <p class="text-orange-500 font-bold mt-2">₹129</p>
+                    <div class="mt-4 flex items-center space-x-4">
+                        <input type="number" id="quantity-onion" min="1" value="1" class="w-20 p-2 border rounded-lg text-center">
+                        <button onclick="orderDosa('Onion Dosa', 'quantity-onion')" class="bg-orange-500 text-white px-4 py-2 rounded-full hover:bg-orange-600">Order Now</button>
+                    </div>
+                </div>
+                <!-- Variety 4 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold">Cheese Dosa</h3>
+                    <p class="text-gray-600 mt-2">Crispy dosa topped with melted cheese, a favorite among kids and adults alike.</p>
+                    <p class="text-orange-500 font-bold mt-2">₹179</p>
+                    <div class="mt-4 flex items-center space-x-4">
+                        <input type="number" id="quantity-cheese" min="1" value="1" class="w-20 p-2 border rounded-lg text-center">
+                        <button onclick="orderDosa('Cheese Dosa', 'quantity-cheese')" class="bg-orange-500 text-white px-4 py-2 rounded-full hover:bg-orange-600">Order Now</button>
+                    </div>
+                </div>
+                <!-- Variety 5 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold">Rava Dosa</h3>
+                    <p class="text-gray-600 mt-2">Thin, crispy dosa made with semolina batter, served with traditional chutneys.</p>
+                    <p class="text-orange-500 font-bold mt-2">₹149</p>
+                    <div class="mt-4 flex items-center space-x-4">
+                        <input type="number" id="quantity-rava" min="1" value="1" class="w-20 p-2 border rounded-lg text-center">
+                        <button onclick="orderDosa('Rava Dosa', 'quantity-rava')" class="bg-orange-500 text-white px-4 py-2 rounded-full hover:bg-orange-600">Order Now</button>
+                    </div>
+                </div>
+                <!-- Variety 6 -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-semibold">Mysore Masala Dosa</h3>
+                    <p class="text-gray-600 mt-2">Spicy dosa with a layer of red chutney and potato filling, served with sambar.</p>
+                    <p class="text-orange-500 font-bold mt-2">₹199</p>
+                    <div class="mt-4 flex items-center space-x-4">
+                        <input type="number" id="quantity-mysore" min="1" value="1" class="w-20 p-2 border rounded-lg text-center">
+                        <button onclick="orderDosa('Mysore Masala Dosa', 'quantity-mysore')" class="bg-orange-500 text-white px-4 py-2 rounded-full hover:bg-orange-600">Order Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-gray-200 py-12">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">About Mr. Dosa</h2>
+            <p class="text-lg text-gray-700 max-w-3xl mx-auto">
+                At Mr. Dosa, we bring the authentic flavors of South India to your plate. Our chefs craft each dish with love and tradition, using fresh ingredients and time-honored recipes. Experience a culinary journey like no other.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-orange-500 text-white py-4">
+        <div class="container mx-auto text-center">
+            <p>&copy; 2025 Mr. Dosa. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // WhatsApp order function
+        function orderDosa(dosaName, quantityId) {
+            const quantity = document.getElementById(quantityId).value;
+            if (quantity < 1) {
+                alert('Please select a valid quantity.');
+                return;
+            }
+            const message = `I'd like to order ${quantity} ${dosaName}(s)`;
+            const encodedMessage = encodeURIComponent(message);
+            window.open(`https://wa.me/9016524978?text=${encodedMessage}`, '_blank');
+        }
+    </script>
+</body>
+</html>
